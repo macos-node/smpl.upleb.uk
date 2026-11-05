@@ -3,7 +3,7 @@ import { classifyReaction, starRating, type ReactionKind } from '@/lib/rating';
 
 // Read reactions from the relays ndisc.blobtree (and future ndisc.smpl)
 // publish to. Mirror the publisher's relay set so we don't miss events.
-const REACTION_RELAYS = ['wss://relay.fizx.uk', 'wss://nos.lol'];
+const REACTION_RELAYS = ['wss://relay.nfunc.xyz', 'wss://nos.lol'];
 
 export type ReactionAgg = {
   up: number;

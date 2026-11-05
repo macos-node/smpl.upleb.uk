@@ -117,7 +117,7 @@ function useUserProfile(pubkey: string | null) {
   useEffect(() => {
     if (!pubkey) { setProfile(null); return; }
     setProfile(null);
-    const relays = ['wss://relay.fizx.uk', 'wss://nos.lol'];
+    const relays = ['wss://relay.nfunc.xyz', 'wss://nos.lol'];
     const sockets: WebSocket[] = [];
     let latestTs = 0;
     relays.forEach(url => {
@@ -189,7 +189,7 @@ const SQUARE_COLORS = Array.from({ length: SQUARE_COUNT }, (_, i) => {
 });
 
 // ── Audio feed via native WebSocket ──────────────────────────────────────────
-const RELAY_URL = 'wss://relay.fizx.uk';
+const RELAY_URL = 'wss://relay.nfunc.xyz';
 // Computed once at module load — keeping it stable so the hero RelayStats
 // filter doesn't change every render (which would reopen its WebSocket).
 const RELAY_STATS_SINCE = Math.floor(Date.now() / 1000) - 86400 * 90;
