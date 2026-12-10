@@ -813,11 +813,11 @@ export default function Index() {
       <div className="flex-1 max-w-5xl mx-auto w-full px-6 py-4 sm:py-6 space-y-10">
 
         {/* Header — one compact row, matching glmps: title · audio · relay pill */}
-        <div className="bg-card border border-border px-3 py-2.5 flex flex-wrap items-center gap-x-3 gap-y-1.5 min-w-0">
+        <div className="bg-card border border-border px-3 py-1.5 flex flex-wrap items-center gap-x-3 gap-y-1.5 min-w-0">
           <div className="leading-none whitespace-nowrap">
             <AnimatedTitle accent="smpl" rest="" from="#FF7849" to="#FFB347" suffixRgba="rgba(255,120,73,0.2)" fontSize="clamp(22px, 3.5vw, 28px)" />
           </div>
-          <span className="shrink-0 rounded-full border border-accent text-accent font-mono text-[10px] leading-none px-2 py-1">audio</span>
+          <span className="shrink-0 font-sans font-bold tracking-tight leading-none whitespace-nowrap text-white" style={{ fontSize: 'clamp(22px, 3.5vw, 28px)' }}>audio</span>
           <RelayStats
             urls={[RELAY_URL]}
             filter={{ kinds: [1, 1063], limit: 100, since: RELAY_STATS_SINCE }}

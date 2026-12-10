@@ -74,27 +74,27 @@ export default function RelayStats({
               className={`inline-block w-1.5 h-1.5 rounded-full shrink-0 ${statusColor(status)}`}
               aria-label={statusLabel(status)}
             />
-            <span className="font-mono text-[10px] text-foreground/85">{domain}</span>
+            <span className="font-mono text-[12px] text-foreground/85">{domain}</span>
             {readable && (
-              <span className="font-mono text-[9px] px-1 border border-primary/50 text-primary/80">
+              <span className="font-mono text-[12px] px-1 border border-primary/50 text-primary/80">
                 READ
               </span>
             )}
             {writable && (
-              <span className="font-mono text-[9px] px-1 border border-accent/50 text-accent/80">
+              <span className="font-mono text-[12px] px-1 border border-accent/50 text-accent/80">
                 WRITE
               </span>
             )}
             {grasp && (
               <span
                 title="GRASP — relay accepts NIP-34 git events"
-                className="font-mono text-[9px] px-1 border border-accent text-accent tracking-widest font-bold"
+                className="font-mono text-[12px] px-1 border border-accent text-accent tracking-widest font-bold"
               >
                 GRASP
               </span>
             )}
             {readable && (
-              <span className="font-mono text-[10px] text-muted-foreground/60 tabular-nums">
+              <span className="font-mono text-[12px] text-muted-foreground/60 tabular-nums">
                 {count}
               </span>
             )}
