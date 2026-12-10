@@ -810,24 +810,19 @@ export default function Index() {
         </div>
       </nav>
 
-      <div className="flex-1 max-w-5xl mx-auto w-full px-6 py-10 space-y-10">
+      <div className="flex-1 max-w-5xl mx-auto w-full px-6 py-4 sm:py-6 space-y-10">
 
-        {/* Hero — hero card (title + subtitle + relay stats + Shaka) */}
-        <div>
-          <div className="bg-card border border-border px-4 py-3 mb-4 min-h-[110px] flex items-start gap-3">
-            <div className="flex-1 min-w-0">
-              <div className="flex items-start gap-1.5">
-                <AnimatedTitle accent="smpl" rest="" from="#FF7849" to="#FFB347" suffixRgba="rgba(255,120,73,0.2)" fontSize="clamp(28px, 5vw, 40px)" />
-                <span className="mt-2.5 inline-block rounded-full border border-accent text-accent font-mono text-[10px] px-2 py-0.5 shrink-0">audio</span>
-              </div>
-            </div>
-            <div className="hidden sm:block shrink-0">
-              <RelayStats
-                urls={[RELAY_URL]}
-                filter={{ kinds: [1, 1063], limit: 100, since: RELAY_STATS_SINCE }}
-              />
-            </div>
+        {/* Header — one compact row, matching glmps: title · audio · relay pill */}
+        <div className="bg-card border border-border px-3 py-2.5 flex flex-wrap items-center gap-x-3 gap-y-1.5 min-w-0">
+          <div className="leading-none whitespace-nowrap">
+            <AnimatedTitle accent="smpl" rest="" from="#FF7849" to="#FFB347" suffixRgba="rgba(255,120,73,0.2)" fontSize="clamp(22px, 3.5vw, 28px)" />
           </div>
+          <span className="shrink-0 rounded-full border border-accent text-accent font-mono text-[10px] leading-none px-2 py-1">audio</span>
+          <RelayStats
+            urls={[RELAY_URL]}
+            filter={{ kinds: [1, 1063], limit: 100, since: RELAY_STATS_SINCE }}
+            className="sm:ml-auto"
+          />
         </div>
 
         {/* Upload */}
